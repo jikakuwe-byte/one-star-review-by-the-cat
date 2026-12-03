@@ -21,7 +21,9 @@
 //      its human in three concrete grievances (warm keyboard, empty bowl,
 //      endless meetings), and the revenge is perfectly in character: not
 //      the keyboard, the mouse — the one thing the human actually needs.
-// Running the program prints that one review, and nothing else.
+// Running the program prints that one review, and nothing else. (Revised
+// twice: first held in a list, then returned to this direct form — the
+// printed review never changed.)
 
 const line =
   "One star. The human works from home but never works for me. Warm keyboard, empty bowl, endless meetings. I sleep on the mouse.";
